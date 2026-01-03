@@ -1,0 +1,8 @@
+{
+  "name": "Palas Barbershop",
+  "description": "Premium Single-Page Website for Coiffeur Palas & Barbershop in Rauenberg, featuring AI style consultation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
